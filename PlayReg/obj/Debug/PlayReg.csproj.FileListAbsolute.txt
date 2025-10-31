@@ -1,0 +1,10 @@
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\bin\Debug\PlayReg.exe.config
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\bin\Debug\PlayReg.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\bin\Debug\PlayReg.pdb
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.csproj.AssemblyReference.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.Form1.resources
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.Properties.Resources.resources
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.csproj.GenerateResource.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.exe
+C:\Users\Kondr\Desktop\Visual Studio 2022\Algoritmizacia\PlayReg\PlayReg\obj\Debug\PlayReg.pdb
